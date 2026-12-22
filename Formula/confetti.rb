@@ -2,7 +2,7 @@ class Confetti < Formula
   desc "Fire themed confetti from the bottom of your screen"
   homepage "https://github.com/umahmood/confetti"
   url "https://github.com/umahmood/confetti/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "c71a0a297237a2a8a2a17101063e4a2571a575dda53dce1248e0f608d226059a"
+  sha256 "9e276a8a3b2233d5bab4acd4903c003c4ba148d1ca6c013005cf906922b72e7c"
   license "MIT"
 
   depends_on :macos
